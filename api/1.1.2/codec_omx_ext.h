@@ -598,7 +598,7 @@ struct CodecVideoColorspace {
     struct ColorAspects aspects;
 };
  
-enum OMXRegisterBufferType {
+enum OMXNegotiateBufType {
     UNDEFINED = -1, // 未协商/未注册的哨兵值，消费端据此判定是否发生过类型注册
     USE_VA,
     USE_DMA_FD,
@@ -616,7 +616,7 @@ struct OMXBufferAppPrivateData {
     int32_t fd;                          /** dma fd or secure dma fd allocated by vender */
     uint32_t sizeOfParam;
     void *param;
-    OMXRegisterBufferType type;          /** buffer 注册类型；追加在尾部，保持既有成员偏移不变（ABI 兼容） */
+    OMXNegotiateBufType type;          /** buffer 注册类型；追加在尾部，保持既有成员偏移不变（ABI 兼容） */
 };
  
 struct CodecLTRParam {
