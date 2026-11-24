@@ -616,7 +616,7 @@ struct OMXBufferAppPrivateData {
     int32_t fd;                          /** dma fd or secure dma fd allocated by vender */
     uint32_t sizeOfParam;
     void *param;
-    OMXNegotiateBufType type;          /** buffer 注册类型；追加在尾部，保持既有成员偏移不变（ABI 兼容） */
+    enum OMXNegotiateBufType type;          /** buffer 注册类型；追加在尾部，保持既有成员偏移不变（ABI 兼容） */
 };
  
 struct CodecLTRParam {
