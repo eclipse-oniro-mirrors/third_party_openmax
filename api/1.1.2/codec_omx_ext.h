@@ -508,6 +508,7 @@ struct OmxVideoParamsWltCrfParam {
 typedef enum OmxEventTypeExt {
     /** WirelessLowdelayDual420*/
     OMX_MotionStatusChanged = OMX_EventVendorStartUnused + 4,
+    OMX_EventVendorFrameDropped = OMX_EventVendorStartUnused + 5,
 }OmxEventTypeExt;
  
 /**
